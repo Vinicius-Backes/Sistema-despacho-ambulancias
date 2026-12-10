@@ -20,7 +20,6 @@ Todas implementadas à mão, sem o tipo `map`, sem `container/*` e sem bibliotec
 | Melhor chamado alcançável e caminho até ele | BFS por ambulância, com orçamento de busca e de tempo por turno | limitado pelo orçamento |
 | Alocação de nós sem pressão no coletor de lixo | Pool de nós com lista de livres | O(1) |
 
-O relatório de projeto (decisões e alternativas descartadas) está em [`Vini/relatorio_de_projeto.md`](Vini/relatorio_de_projeto.md).
 
 ## Estrutura do repositório
 
