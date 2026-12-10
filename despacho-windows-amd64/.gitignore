@@ -1,0 +1,18 @@
+# Executáveis e binários compilados (o kit do professor e os bots)
+bin/
+*.exe
+*.test
+*.out
+meubot
+meubot.exe
+
+# Saídas das partidas
+*.jsonl
+tempos*.csv
+resumo*.json
+
+# Editores e sistema
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
